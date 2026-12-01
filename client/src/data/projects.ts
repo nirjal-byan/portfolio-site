@@ -23,7 +23,7 @@ export const projects = [
   {
     title: "Barista Bee Coffee School",
     desc: "Website for a barista training school in Perth, Australia. Worked on the UI, booking, payments, admin panel, and SEO.",
-    tags: ["Next.js", "MUI", "Tailwind CSS", "NestJS", "PostgreSQL", "SEO"],
+    tags: ["Next.js", "MUI", "Tailwind CSS", "NestJS", "PostgreSQL", "Prisma ORM", "SEO"],
     github: undefined,
     demo: "https://baristabeeschool.com/"
   },
