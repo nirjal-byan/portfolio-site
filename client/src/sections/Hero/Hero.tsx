@@ -28,7 +28,7 @@ export default function Hero() {
       </div>
       <p className="intro-description">
         Software product engineer specializing in product design and full stack development.
-        Currently at <a href="#experience">Adhi Global</a>, turning ideas into complete
+        Currently at <a href="https://adhiglobal.com/" target="_blank" rel="noreferrer">Adhi Global</a>, turning ideas into complete
         applications, while exploring personal projects on the side.
       </p>
       <p className="intro-contact mt-[14px]">

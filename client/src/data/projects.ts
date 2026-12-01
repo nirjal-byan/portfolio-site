@@ -21,6 +21,20 @@ export const projects = [
     github: "https://github.com/nirjal-byan/puffin-pal",
   },
   {
+    title: "Barista Bee Coffee School",
+    desc: "Website for a barista training school in Perth, Australia. Worked on the UI, booking, payments, admin panel, and SEO.",
+    tags: ["Next.js", "MUI", "Tailwind CSS", "NestJS", "PostgreSQL", "SEO"],
+    github: undefined,
+    demo: "https://baristabeeschool.com/"
+  },
+  {
+    title: "Ivy Reign",
+    desc: "Shopify website for a beauty brand based in Perth, Australia. Worked on the UI as part of a collaborative project.",
+    tags: ["Shopify", "UI Design", "E-commerce"],
+    github: undefined,
+    demo: "https://ivyreign.com/"
+  },
+  {
     title: "KhataKitab",
     desc: "A complete website design for a school management system, created in Figma with a focus on clear navigation and an intuitive user experience.",
     tags: ["Figma", "UI/UX Design", "Web Design", "School Management"],
