@@ -1,13 +1,12 @@
 export const projects = [
-  // Hidden pending NDA consent
-  // {
-  //   title: "Adhi Global",
-  //   desc: "Website and visual identity design for Adhi Global, the software agency where I currently work, including logo designs, brand concepts, and a complete website design in Figma.",
-  //   tags: ["Figma", "UI/UX Design", "Web Design", "Logo Design", "Brand Identity"],
-  //   github: undefined,
-  //   figma: "https://www.figma.com/design/buLErAkFrRCPHViTzyf00n/Adhi-Global?node-id=0-1&p=f&t=QwkeiqXILhDDZEvJ-0",
-  //   demo: "https://adhiglobal.com/"
-  // },
+  {
+    title: "Adhi Global",
+    desc: "Website and visual identity design for Adhi Global, the software agency where I currently work, including logo designs, brand concepts, and a complete website design in Figma.",
+    tags: ["Figma", "UI/UX Design", "Web Design", "Logo Design", "Brand Identity"],
+    github: undefined,
+    figma: "https://www.figma.com/design/buLErAkFrRCPHViTzyf00n/Adhi-Global?node-id=0-1&p=f&t=QwkeiqXILhDDZEvJ-0",
+    demo: "https://adhiglobal.com/"
+  },
   {
     title: "Yompi",
     desc: "An ongoing trekking and tourism discovery platform for Nepal, with an interactive map of real terrain, peaks, passes and trails, and trek details backed by cited sources.",
@@ -35,15 +34,14 @@ export const projects = [
     github: undefined,
     demo: "https://ivyreign.com/"
   },
-  // Hidden pending NDA consent
-  // {
-  //   title: "KhataKitab",
-  //   desc: "A complete website design for a school management system, created in Figma with a focus on clear navigation and an intuitive user experience.",
-  //   tags: ["Figma", "UI/UX Design", "Web Design", "School Management"],
-  //   github: undefined,
-  //   figma: "https://www.figma.com/design/2oivJVauGIvM5RukVO24OA/Untitled?node-id=0-1&t=VHW4kaiCYt14PzXi-1",
-  //   demo: "https://khatakitab.com/"
-  // },
+  {
+    title: "KhataKitab",
+    desc: "A complete website design for a school management system, created in Figma with a focus on clear navigation and an intuitive user experience.",
+    tags: ["Figma", "UI/UX Design", "Web Design", "School Management"],
+    github: undefined,
+    figma: "https://www.figma.com/design/2oivJVauGIvM5RukVO24OA/Untitled?node-id=0-1&t=VHW4kaiCYt14PzXi-1",
+    demo: "https://khatakitab.com/"
+  },
   {
     title: "Himalayan Sip",
     desc: "Cafe website built to showcase the brand with a clean, inviting interface and a modern browsing experience.",
